@@ -1092,6 +1092,32 @@
                     "class":"supply"
                 }
             ]
+        },
+        {
+            "id": "SOrF",
+            "group": "Scope or Authority",
+            "stratagems": [
+                {
+                    "name": "AMW-20 Apex",
+                    "code": "AMW20",
+                    "sequence": ["down","left","left","up","down","left"],
+                    "cooldown": 480,
+                    "uses": "ထ",
+                    "activation": 8,
+                    "icon":"Apex_Stratagem.svg",
+                    "class":"supply"
+                },
+                {
+                    "name": "LAS-44 Nova",
+                    "code": "LAS44",
+                    "sequence": ["down","left","right","down","down"],
+                    "cooldown": 480,
+                    "uses": "ထ",
+                    "activation": 8,
+                    "icon":"Nova_Stratagem.svg",
+                    "class":"supply"
+                }
+            ]
         }
     ]
 }

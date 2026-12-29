@@ -117,7 +117,7 @@
                 {
                     "name": "Buzzard Rearm",
                     "code": "RearmB",
-                    "sequence": ["up","up","left","up","right"],
+                    "sequence": ["up","left","down","right","up","up"],
                     "cooldown": 300,
                     "uses": "ထ",
                     "activation": 0,

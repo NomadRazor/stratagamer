@@ -115,6 +115,16 @@
                     "class":"mission"
                 },
                 {
+                    "name": "Buzzard Rearm",
+                    "code": "RearmB",
+                    "sequence": ["up","up","left","up","right"],
+                    "cooldown": 300,
+                    "uses": "ထ",
+                    "activation": 0,
+                    "icon":"Buzzard_Rearm.svg",
+                    "class":"mission"
+                },
+                {
                     "name": "Dark Fluid",
                     "code": "DarkFluid",
                     "sequence": ["up","left","right","down","up","up"],
@@ -1185,7 +1195,7 @@
                 }
             ]
         },
-         {
+        {
             "id": "DUNE",
             "group": "HD2 x DUNE",
             "stratagems": [
@@ -1208,6 +1218,32 @@
                     "activation": 8,
                     "icon":"Stone_Burner.svg",
                     "class":"supply"
+                }
+            ]
+        },
+        {
+            "id": "Buzzard",
+            "group": "Buzzard strikes",
+            "stratagems": [
+                {
+                    "name": "Buzzard Mini-Nuke Strike",
+                    "code": "BMNS",
+                    "sequence": ["up","right","down","down","up","up"],
+                    "cooldown": 45,
+                    "uses": "2",
+                    "activation": 10,
+                    "icon":"Buzzard_Mini-Nuke_Strike.svg",
+                    "class":"offensive"
+                },
+                {
+                    "name": "Buzzard Napalm Barrage",
+                    "code": "BNB",
+                    "sequence": ["up","right","right","left","down","down"],
+                    "cooldown": 45,
+                    "uses": "3",
+                    "activation": 10,
+                    "icon":"Buzzard_Napalm_Barrage.svg",
+                    "class":"offensive"
                 }
             ]
         }

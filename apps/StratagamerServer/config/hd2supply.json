@@ -716,6 +716,26 @@
                     "class":"supply"
                 },
                 {
+                    "name": "M-103 Supply FRV",
+                    "code": "M103",
+                    "sequence": ["left","down","left","left","down","up","right"],
+                    "cooldown": 480,
+                    "uses": "ထ",
+                    "activation": 11,
+                    "icon":"Supply_FRV.svg",
+                    "class":"supply"
+                },
+                {
+                    "name": "M-104 Incinerator FRV",
+                    "code": "M104",
+                    "sequence": ["left","down","right","left","down","up","up"],
+                    "cooldown": 480,
+                    "uses": "ထ",
+                    "activation": 11,
+                    "icon":"Incinerator_FRV.svg",
+                    "class":"supply"
+                },
+                {
                     "name": "Eagle Strafing Run",
                     "code": "Strafing",
                     "sequence": ["up","right","right"],
@@ -1089,6 +1109,16 @@
                     "uses": "ထ",
                     "activation": 11,
                     "icon":"Bastion MK XVI.svg",
+                    "class":"supply"
+                },
+                {
+                    "name": "TD-110 Maelstrom",
+                    "code": "TD110",
+                    "sequence": ["left","down","right","down","left","down","up","left","right"],
+                    "cooldown": 780,
+                    "uses": "ထ",
+                    "activation": 11,
+                    "icon":"Maelstrom.svg",
                     "class":"supply"
                 }
             ]

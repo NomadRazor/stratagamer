@@ -1118,6 +1118,42 @@
                     "class":"supply"
                 }
             ]
+        },
+        {
+            "id": "ExoEx",
+            "group": "Exo Experts",
+            "stratagems": [
+                {
+                    "name": "MGX-42 Bullet Storm",
+                    "code": "MGX-42",
+                    "sequence": ["down","left","down","right","up","left"],
+                    "cooldown": 70,
+                    "uses": "ထ",
+                    "activation": 7,
+                    "icon":"Bullet_Storm.svg",
+                    "class":"supply"
+                },
+                {
+                    "name": "EXO-55 Breakthrough Exosuit",
+                    "code": "EXO-55",
+                    "sequence": ["left","down","right","left","right","down","up"],
+                    "cooldown": 420,
+                    "uses": "3",
+                    "activation": 11,
+                    "icon":"Breakthrough_Exosuit.svg",
+                    "class":"supply"
+                },
+                {
+                    "name": "EXO-51 Lumberer Exosuit",
+                    "code": "EXO-51",
+                    "sequence": ["left","down","right","up","right","left","up"],
+                    "cooldown": 420,
+                    "uses": "3",
+                    "activation": 11,
+                    "icon":"Lumberer_Exosuit.svg",
+                    "class":"supply"
+                }
+            ]
         }
     ]
 }

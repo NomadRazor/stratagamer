@@ -1184,6 +1184,32 @@
                     "class":"supply"
                 }
             ]
+        },
+         {
+            "id": "DUNE",
+            "group": "HD2 x DUNE",
+            "stratagems": [
+                {
+                    "name": "DI-2 Shield Piercer",
+                    "code": "DI2",
+                    "sequence": ["down","up","left","right","down","up"],
+                    "cooldown": 480,
+                    "uses": "ထ",
+                    "activation": 8,
+                    "icon":"Shield_Piercer.svg",
+                    "class":"supply"
+                },
+                {
+                    "name": "BOM-30 Stone Burner",
+                    "code": "BOM30",
+                    "sequence": ["down","right","up","down","down"],
+                    "cooldown": 480,
+                    "uses": "ထ",
+                    "activation": 8,
+                    "icon":"Stone_Burner.svg",
+                    "class":"supply"
+                }
+            ]
         }
     ]
 }

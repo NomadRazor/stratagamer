@@ -1228,7 +1228,7 @@
                 {
                     "name": "Buzzard Mini-Nuke Strike",
                     "code": "BMNS",
-                    "sequence": ["up","right","down","down","up","up"],
+                    "sequence": ["up","left","down","down","up","up"],
                     "cooldown": 45,
                     "uses": "2",
                     "activation": 10,
@@ -1238,7 +1238,7 @@
                 {
                     "name": "Buzzard Napalm Barrage",
                     "code": "BNB",
-                    "sequence": ["up","right","right","left","down","down"],
+                    "sequence": ["up","left","left","right","down","down"],
                     "cooldown": 45,
                     "uses": "3",
                     "activation": 10,
